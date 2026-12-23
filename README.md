@@ -17,3 +17,7 @@ the Pcb board works as the body of the drone, mitigating the need to design a se
 
 
 # firmware 
+
+
+
+# bom
