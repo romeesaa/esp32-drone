@@ -1,5 +1,6 @@
 # esp32-drone
 custom esp32 drone is a light weight drone powered by an esp32 microcontroller. 
+p.s to the reviewer the uh arm like holes will hold the propellers that i will make as a cad project later
 
 # features
 the Pcb board works as the body of the drone, mitigating the need to design a separate 3d printed body. it has a battery which can be charged using a usbc cable.
