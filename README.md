@@ -5,6 +5,8 @@ p.s to the reviewer the uh arm like holes will hold the propellers that i will m
 # features
 the Pcb board works as the body of the drone, mitigating the need to design a separate 3d printed body. it has a battery which can be charged using a usbc cable.
 
+# zine
+<img width="585" height="729" alt="Screenshot 2026-12-29 135453" src="https://github.com/user-attachments/assets/c96aeb19-c382-41e5-bf77-d9790a65a192" />
 
 # schematic
 <img width="853" height="645" alt="image" src="https://github.com/user-attachments/assets/17ee4c42-4219-41be-98c3-79aa268deb27" />
