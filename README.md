@@ -15,9 +15,6 @@ the Pcb board works as the body of the drone, mitigating the need to design a se
 # 3d view
 <img width="722" height="631" alt="image" src="https://github.com/user-attachments/assets/dda3e77b-bfdd-43ad-8a98-2349de119ee2" />
 
-# custom propellers 
-
-
 # firmware 
 
 
