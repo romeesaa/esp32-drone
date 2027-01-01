@@ -19,8 +19,9 @@ the Pcb board works as the body of the drone, mitigating the need to design a se
 <img width="722" height="631" alt="image" src="https://github.com/user-attachments/assets/dda3e77b-bfdd-43ad-8a98-2349de119ee2" />
 
 # firmware 
-
-
+First, download the ESP32 Flash Download Tool
+Extract it to a folder and double-click on the .exe file to run it. When prompted, select ESP32 in the chip type field and click on OK.
+Select the firmware file with the ESPDrone.bin file and add the address as 0x00. Select the proper COM port and click on erase. Once the flash erase is complete, click on START to flash the firmware
 # BOM
 | Reference | Qty | Value / Part | Package / Footprint | Supplier | Unit Cost (USD) | Line Total (USD) | Notes |
 | :--- | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -62,3 +63,7 @@ the Pcb board works as the body of the drone, mitigating the need to design a se
 | U4 | 1 | MPU-6050 | `InvenSense_QFN-24_4x4mm_P0.5mm` | [LCSC (C24112)](https://www.lcsc.com/product-detail/C24112.html) | $17.3528 | $17.3528 | Verified TDK InvenSense listing |
 | U5 | 1 | CP2102N-A02-GQFN28 | `QFN-28-1EP_5x5mm_P0.5mm` | [LCSC (C1550553)](https://www.lcsc.com/product-detail/C1550553.html) | $1.5894 | $1.5894 | Verified 1+ price |
 | **TOTAL** | **74** | **Total Estimated Cost** | — | — | — | **$25.20** 
+
+# credits
+circuit digest on youtube (i used their guide to make the schematic and pcb board shape and used their firmware)
+i think this was a good start before making my very own custom drone without any guide as i got to learn alots about drones work :)!
